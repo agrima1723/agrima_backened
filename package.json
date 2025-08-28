@@ -2,9 +2,10 @@
   "name": "chai-aur-backened",
   "version": "1.0.0",
   "description": "a backened project",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev" : "nodemon src/index.js"
   },
   "repository": {
     "type": "git",
@@ -17,7 +18,10 @@
   "author": "agrima soni",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/agrima1723/backened_agrima/issues"
+    "url": "https://github.com/agrima1723/agrima_backened/issues"
   },
-  "homepage": "https://github.com/agrima1723/backened_agrima#readme"
+  "homepage": "https://github.com/agrima1723/agrima_backened#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
 }
