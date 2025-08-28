@@ -1,26 +1,21 @@
 {
-  "name": "chaibackened",
+  "name": "chai-aur-backened",
   "version": "1.0.0",
-  "description": "a basic app",
+  "description": "a backened project",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [
-    "node",
-    "chai"
-  ],
-  "author": "agrima soni",
-  "license": "ISC",
-  "dependencies": {
-    "dotenv": "^17.2.1",
-    "express": "^5.1.0"
-  },
-  "devDependencies": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/agrima1723/backened_agrima.git"
   },
+  "keywords": [
+    "javascript",
+    "backened"
+  ],
+  "author": "agrima soni",
+  "license": "ISC",
   "bugs": {
     "url": "https://github.com/agrima1723/backened_agrima/issues"
   },
